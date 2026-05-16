@@ -1,0 +1,20 @@
+<students>
+    <student id="1">
+        <name>Иванов</name>
+        <age>19</age>
+        <group>П-41</group>
+        <grade>4.5</grade>
+    </student>
+    <student id="2">
+        <name>Петрова</name>
+        <age>20</age>
+        <group>П-42</group>
+        <grade>4.7999999999999998</grade>
+    </student>
+    <student id="3">
+        <name>Сидоров</name>
+        <age>18</age>
+        <group>П-41</group>
+        <grade>3.8999999999999999</grade>
+    </student>
+</students>
